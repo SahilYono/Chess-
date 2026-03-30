@@ -186,7 +186,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Chess Master Background_0: -7914335431812433415
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

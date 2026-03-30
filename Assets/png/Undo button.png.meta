@@ -186,7 +186,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Undo button_0: 1346326565044734903
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
